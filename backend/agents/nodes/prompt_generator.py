@@ -116,7 +116,7 @@ async def prompt_generator(state: AgentState) -> AgentState:
 
     llm = ChatGroq(
         api_key=settings.GROQ_API_KEY,
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         temperature=0.3,
         max_tokens=4000,
     )
